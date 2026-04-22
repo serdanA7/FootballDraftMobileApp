@@ -1,0 +1,36 @@
+name: football_draft_builder_flutter
+description: A simple football draft builder demo app.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  drift: ^2.30.0
+  drift_flutter: ^0.2.8
+  sqlite3_flutter_libs: ^0.5.41
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  provider: ^6.1.5+1
+  http: ^1.6.0
+  stomp_dart_client: ^3.0.1
+  synchronized: ^3.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  drift_dev: ^2.30.0
+  build_runner: ^2.10.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+
